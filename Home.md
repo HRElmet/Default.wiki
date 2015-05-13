@@ -11,3 +11,5 @@
 [5. etapp](5.-etapp)
 
 [6. etapp](6.-etapp)
+
+[7. etapp](7.-etapp)
